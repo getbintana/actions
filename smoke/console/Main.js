@@ -2,6 +2,6 @@
  * The arithmetic is the vendored QuickJS patch answering from the package. */
 function Main() {
     const answer = new Decimal("10") / 3 * 3;
-    print("smoke: " + answer);
+    Console.WriteLine("smoke: " + answer);
     Application.Quit(answer.toString() === "10" ? 0 : 1);
 }
